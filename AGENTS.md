@@ -36,7 +36,7 @@ Outside this repo, `lux3d-core` also depends on wgpu 29 directly, to check for `
 
 ## Rules
 - **Nothing secret in git:** no tokens, keys or personal paths in code, tests or fixtures.
-- **No weights, models or large data in git.** Tests that need TripoSR's weights or golden outputs read them from a local path given at run time. The golden files come from the private `forge-models` repo: name it, never quote it.
+- **No weights, models or large data in git.** Tests that need TripoSR's weights or golden outputs read them from a local path given at run time. The golden files come from the private `forge-private` repo: name it, never quote it.
 - **Licenses:** check anything new (a crate, a shader, a snippet) against forge [D-23](https://github.com/h3ckman/forge/blob/main/docs/decisions/D-23-license-boundaries.md) before it's used. Never RMBG-1.4, RMBG-2.0 or rembg's default model: their weights are non-commercial.
 - **ggml's notice travels with the shaders,** including any shader newly taken from llama.cpp.
 - **New files** start with `SPDX-License-Identifier: MIT OR Apache-2.0`, the workspace's license.
